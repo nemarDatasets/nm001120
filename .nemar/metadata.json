@@ -1,0 +1,125 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Giulio Besi": {
+      "orcid": "0009-0006-8158-5021",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia",
+          "identifier": "https://ror.org/02d4c4y02",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Alessandra Fava": {
+      "orcid": "0009-0007-2753-6947",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia",
+          "identifier": "https://ror.org/02d4c4y02",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Haoxiang Wu": {
+      "orcid": "0009-0001-6901-4334"
+    },
+    "Sara Garavini": {
+      "orcid": "0009-0007-6908-9516"
+    },
+    "Lorenzo Sabattini": {
+      "orcid": "0000-0002-2734-5549",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia",
+          "identifier": "https://ror.org/02d4c4y02",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Federica Ferraguti": {
+      "orcid": "0000-0002-4989-1567",
+      "affiliations": [
+        {
+          "name": "University of Modena and Reggio Emilia",
+          "identifier": "https://ror.org/02d4c4y02",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21573324",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.dib.2026.113312",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001120",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001120",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "570 MB (177 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during shoulder rehabilitation exercises with a robotic orthopaedic device. Tasks include abduction, flexion, and rowing movements in repetition-based and 30-second formats, as well as rest. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
+  "methods_description": "sEMG was recorded from participants performing robot-assisted shoulder exercises (abduction, flexion, rower; 10 repetitions or 30 seconds each) and rest. Data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "robotic rehabilitation"
+    },
+    {
+      "term": "shoulder"
+    },
+    {
+      "term": "orthopaedic rehabilitation"
+    }
+  ],
+  "source_hash": "40957ccc9a00617d3cb60e704e959db874ca2852ee739cb0ff2cce1ec0cc75ea"
+}
