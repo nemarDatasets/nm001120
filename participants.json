@@ -1,0 +1,8 @@
+{
+  "source_id": {
+    "Description": "Original participant folder label (Subject_01..Subject_31)"
+  },
+  "recordings": {
+    "Description": "Number of shoulder rehabilitation EMG recordings"
+  }
+}

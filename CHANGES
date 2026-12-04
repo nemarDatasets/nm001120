@@ -1,0 +1,12 @@
+1.0.1 2026-12-04
+  - inserted README H1 title matching dataset Name.
+  - normalized SourceDatasets DOI to bare identifier.
+  - added README citation section.
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-12-04
+  - Converted zenodo:21573324 (ARSPain, Besi et al., 2026) 25-subject 4-channel shoulder surface EMG dataset (175 recordings at 4370 Hz, ~3.13 hours) into BIDS-EMG (BDF format).

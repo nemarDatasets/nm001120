@@ -1,0 +1,27 @@
+# Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)
+
+## What this dataset is
+
+BIDS (raw) neurophysiology dataset: Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset). This deposit contains 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs. Source record: https://zenodo.org/records/21573324.
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+In preparation
+
+## Citation and contact
+
+Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)". https://zenodo.org/records/21573324. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025.
+
+## At a glance
+
+- 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs (conversion is signal-identical; details in Conversion above).

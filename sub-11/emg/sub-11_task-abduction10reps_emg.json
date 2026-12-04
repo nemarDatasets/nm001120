@@ -1,0 +1,28 @@
+{
+  "TaskName": "abduction10reps",
+  "Manufacturer": "Delsys",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 4370.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 113.94942791762014,
+  "RecordingType": "continuous",
+  "EMGReference": "Not specified in source metadata",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Four wireless single-channel Delsys Avanti surface EMG sensors placed over anterior deltoid, rear deltoid, upper trapezius, and lower trapezius during robotic orthopaedic shoulder rehabilitation.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 10,
+      "LowpassCutoff": 850
+    }
+  },
+  "ManufacturersModelName": "Trigno Centro (Avanti)",
+  "InstitutionName": "University of Modena and Reggio Emilia",
+  "TaskDescription": "Robotic shoulder rehabilitation condition (Abduction / 10_reps) with oral cues triggering simulated pain-related motor behaviors."
+}

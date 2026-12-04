@@ -1,0 +1,36 @@
+{
+  "Name": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Giulio Besi",
+    "Alessandra Fava",
+    "Haoxiang Wu",
+    "Sara Garavini",
+    "Lorenzo Sabattini",
+    "Federica Ferraguti"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/21573324",
+    "https://doi.org/10.1016/j.dib.2026.113312"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/21573324",
+      "DOI": "10.5281/zenodo.21573324"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
