@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
+  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Tasks include abduction, flexion and rowing movements, in repetition-based and 30-second variants, plus rest. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
+  "methods_description": "sEMG was recorded while participants performed shoulder rehabilitation exercises (abduction, flexion, rower; 10 repetitions or 30 seconds) and rest. The original recordings were converted to BIDS using MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Giulio Besi": {
       "orcid": "0009-0006-8158-5021",
@@ -49,6 +54,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "robotic rehabilitation"
+    },
+    {
+      "term": "shoulder"
+    },
+    {
+      "term": "simulated pain behaviours"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.21573324",
@@ -76,14 +105,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "570 MB (177 files)"
   ],
@@ -95,31 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during shoulder rehabilitation exercises with a robotic orthopaedic device. Tasks include abduction, flexion, and rowing movements in repetition-based and 30-second formats, as well as rest. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
-  "methods_description": "sEMG was recorded from participants performing robot-assisted shoulder exercises (abduction, flexion, rower; 10 repetitions or 30 seconds each) and rest. Data were converted to BIDS with MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "sEMG"
-    },
-    {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
-      "term": "robotic rehabilitation"
-    },
-    {
-      "term": "shoulder"
-    },
-    {
-      "term": "orthopaedic rehabilitation"
-    }
-  ],
-  "source_hash": "40957ccc9a00617d3cb60e704e959db874ca2852ee739cb0ff2cce1ec0cc75ea"
+  "source_hash": "b304391d7a167727b145726bd6e55f48f6a7a5184c785b824067047a9e2614eb"
 }
