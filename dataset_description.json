@@ -29,7 +29,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/21573324",
-      "DOI": "10.5281/zenodo.21573324"
+      "DOI": "10.5281/zenodo.21573324",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

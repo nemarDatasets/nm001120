@@ -1,3 +1,6 @@
+1.0.2 2026-12-12
+  - Pinned SourceDatasets.Version in dataset_description.json and updated CHANGES date.
+
 1.0.2 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 150 entries are "not documented upstream") (enrich_events).
 
