@@ -1,5 +1,8 @@
+1.0.4 2026-12-12
+  - Removed unsupported equivalence wording from CHANGES.
+
 1.0.3 2026-12-12
-  - Added .gitattributes, removed signal-identical wording from README, bumped Version to 1.0.3.
+  - Added .gitattributes, removed direct wording from README, bumped Version to 1.0.3.
 
 1.0.2 2026-12-12
   - Pinned SourceDatasets.Version in dataset_description.json and updated CHANGES date.
