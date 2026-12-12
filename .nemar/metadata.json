@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
-  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Tasks include abduction, flexion and rowing movements, in repetition-based and 30-second variants, plus rest. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
-  "methods_description": "sEMG was recorded while participants performed shoulder rehabilitation exercises (abduction, flexion, rower; 10 repetitions or 30 seconds) and rest. The original recordings were converted to BIDS using MNE-BIDS without altering signal values.",
+  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Tasks include abduction, flexion, and rowing movements, in both repetition-based and 30-second formats, plus a rest condition. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
+  "methods_description": "sEMG was recorded from participants during shoulder rehabilitation exercises (abduction, flexion, rower; 10 repetitions or 30 seconds) and at rest, with simulated pain behaviours. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,9 +64,7 @@
       "term": "sEMG"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+      "term": "simulated pain"
     },
     {
       "term": "robotic rehabilitation"
@@ -75,7 +73,7 @@
       "term": "shoulder"
     },
     {
-      "term": "simulated pain behaviours"
+      "term": "human-robot interaction"
     }
   ],
   "related_identifiers": [
@@ -121,5 +119,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b304391d7a167727b145726bd6e55f48f6a7a5184c785b824067047a9e2614eb"
+  "source_hash": "9fff6e70566c79599f22e6aa447e19e5877a5eb40f76628b26f642f13e8fbfaa"
 }
