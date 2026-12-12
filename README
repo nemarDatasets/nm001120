@@ -11,7 +11,7 @@ In preparation
 
 ## Citation and contact
 
-Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)". https://zenodo.org/records/21573324. This deposit is a signal-identical BIDS conversion of that release.
+Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)". https://zenodo.org/records/21573324. This deposit is a BIDS conversion of that release.
 
 ## Conversion
 
@@ -24,4 +24,4 @@ Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without 
 
 ## At a glance
 
-- 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs (conversion is signal-identical; details in Conversion above).
+- 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs (conversion is direct; details in Conversion above).

@@ -1,0 +1,7 @@
+* annex.largefiles=(largerthan=100kb)
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+.gitattributes annex.largefiles=nothing
