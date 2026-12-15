@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
-  "description": "Surface electromyography (sEMG) recordings from 25 participants performing shoulder rehabilitation exercises with a robotic orthopaedic system while simulating pain-related behaviours. Tasks include abduction, flexion, and rowing movements in repetition-based and timed conditions, plus rest. The dataset supports research on pain detection and adaptive human-robot interaction in robotic rehabilitation.",
-  "methods_description": "sEMG was recorded from participants during shoulder rehabilitation exercises (abduction, flexion, rower; 10 repetitions or 30 seconds) and at rest, with simulated pain behaviours. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Surface electromyography (sEMG) recordings from 25 participants performing shoulder rehabilitation movements (abduction, flexion, and rowing) in the context of robotic orthopaedic rehabilitation. The dataset captures simulated pain-related behaviours during repetition-based and 30-second tasks, alongside rest recordings. It supports research on pain detection and adaptive robotic rehabilitation, and is provided in BIDS format converted from the original Zenodo release.",
+  "methods_description": "sEMG was recorded from 25 participants during shoulder rehabilitation tasks (abduction, flexion, rower), each performed as 10 repetitions or over 30 seconds, plus a rest condition. Pain-related behaviours were simulated. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,16 +64,18 @@
       "term": "sEMG"
     },
     {
-      "term": "simulated pain"
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "shoulder rehabilitation"
     },
     {
       "term": "robotic rehabilitation"
     },
     {
-      "term": "shoulder"
-    },
-    {
-      "term": "human-robot interaction"
+      "term": "simulated pain"
     }
   ],
   "related_identifiers": [
@@ -119,5 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c760ef932160ead53455eaf02a62931ab222c81a76eef713f1101b620e28d7cf"
+  "source_hash": "36fa710f3a3e32a63c01b19d4edad000e596a4cb638418ab523febf46e9e4234"
 }
