@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
-  "description": "Surface electromyography (sEMG) recordings from 25 participants performing shoulder rehabilitation movements (abduction, flexion, and rowing) in the context of robotic orthopaedic rehabilitation. The dataset captures simulated pain-related behaviours during repetition-based and 30-second tasks, alongside rest recordings. It supports research on pain detection and adaptive robotic rehabilitation, and is provided in BIDS format converted from the original Zenodo release.",
-  "methods_description": "sEMG was recorded from 25 participants during shoulder rehabilitation tasks (abduction, flexion, rower), each performed as 10 repetitions or over 30 seconds, plus a rest condition. Pain-related behaviours were simulated. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Participants performed abduction, flexion and rowing movements, as 10 repetitions or over 30 seconds, plus a rest condition. Four shoulder muscle channels were recorded with wireless sensors, and pain simulation events are annotated. This is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "sEMG was recorded at 4370 Hz from four channels (anterior deltoid, rear deltoid, upper trapezius, lower trapezius) using Delsys Trigno Centro (Avanti) wireless sensors. Each participant completed seven tasks (abduction, flexion and rowing, each as 10 repetitions or 30 seconds, plus rest). Pain simulation events were marked in the recordings. Data were stored as BDF and converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,7 +75,7 @@
       "term": "robotic rehabilitation"
     },
     {
-      "term": "simulated pain"
+      "term": "human-robot interaction"
     }
   ],
   "related_identifiers": [
@@ -121,5 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "36fa710f3a3e32a63c01b19d4edad000e596a4cb638418ab523febf46e9e4234"
+  "source_hash": "2e4af381fb0a0255d85ef25e63ae220a480ad98c9d5abd5e5da5105b70b93eb9"
 }
