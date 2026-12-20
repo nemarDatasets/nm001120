@@ -2,26 +2,73 @@
 
 ## What this dataset is
 
-BIDS (raw) neurophysiology dataset: Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset). This deposit contains 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs. Source record: https://zenodo.org/records/21573324.
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+BIDS (raw) surface electromyography (sEMG) dataset of simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises.
 
-In preparation
+- 25 human participants (`sub-01` to `sub-31`, with some numbers absent; the BIDS labels are not renumbered).
+- 7 tasks: abduction10reps, abduction30secs, flexion10reps, flexion30secs, rower10reps, rower30secs, rest. The movement tasks are abduction, flexion and rowing, each performed as 10 repetitions or over 30 seconds; `rest` is a resting condition.
+- 175 BDF sEMG recordings in total (7 per participant).
+- 4 sEMG channels per recording: Anterior_Deltoid, Rear_Deltoid, Upper_Trapezius, Lower_Trapezius (Delsys Trigno Centro (Avanti) wireless sensors).
+- Sampling rate: 4370 Hz (`SamplingFrequency` in each `*_emg.json`).
+- Events and markers: 150 `*_events.tsv` files (the six non-rest tasks, 25 participants each), 1110 events in total, all with `value` 1 = `pain_simulation`. The `rest` recordings have no events file. Event onsets are in seconds and in sample numbers.
+
+Source record: https://zenodo.org/records/21573324 (DOI 10.5281/zenodo.21573324).
 
 ## Citation and contact
 
 Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)". https://zenodo.org/records/21573324. This deposit is a BIDS conversion of that release.
 
+Associated data article: https://doi.org/10.1016/j.dib.2026.113312
+
+BIDS conversion tool: Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
+
 ## Conversion
 
-Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values.
+Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS 0.20.0 (`GeneratedBy` in dataset_description.json), without altering the underlying signal values.
 
-## Licence and ethics status (2026-12-04)
+## Licence and ethics
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025.
+- Licence: CC-BY-4.0, as recorded in dataset_description.json. The full licence text is in the `LICENSE` file.
+- Ethics approvals, as recorded in dataset_description.json: The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025.
+
+## Directory layout
+
+```
+.
+├── .bidsignore
+├── .gitattributes
+├── .gitignore
+├── .github/workflows/
+│   ├── bids-validation.yml
+│   ├── pr-merge.yml
+│   └── version-check.yml
+├── .nemar/
+│   └── metadata.json
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── derivatives/
+│   └── neuralreport/
+│       ├── README.md
+│       ├── dataset_description.json
+│       ├── report.html
+│       └── summary.json
+└── sub-01/ … sub-31/ (25 participant folders: sub-01 to sub-15, sub-21 to sub-25, sub-27 to sub-31)
+    ├── sub-XX_scans.tsv
+    └── emg/
+        ├── sub-XX_task-<task>_emg.bdf         (7 per participant)
+        ├── sub-XX_task-<task>_emg.json        (7 per participant)
+        ├── sub-XX_task-<task>_channels.tsv    (7 per participant)
+        ├── sub-XX_task-<task>_events.tsv      (6 per participant; not for rest)
+        └── sub-XX_task-<task>_events.json     (6 per participant; not for rest)
+```
+
+- `participants.tsv` / `participants.json`: participant_id and the number of recordings per participant.
+- `derivatives/neuralreport/`: an automated quality-control and feasibility report (derivative, not raw data). Its README gives the summary.
+- `.bidsignore`, `.gitignore`, `.gitattributes`, `.github/` and `.nemar/`: repository and platform configuration, not part of the BIDS data.
 
 ## At a glance
 
-- 25 participant(s); task(s): abduction10reps, abduction30secs, flexion10reps, flexion30secs, rest, rower10reps, rower30secs (conversion is direct; details in Conversion above).
+- 25 participants; 7 tasks; 175 BDF sEMG recordings; 4 channels per recording; 4370 Hz; events in 150 files for the six non-rest tasks (1110 events, marker value 1 = `pain_simulation`).

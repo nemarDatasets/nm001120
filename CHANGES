@@ -1,19 +1,24 @@
-1.0.5 2026-12-15
+1.0.6	2026-12-20
+  - participants.tsv and participants.json: removed the source_id column (the original Subject_NN folder labels); participants.tsv now lists participant_id and recordings only.
+  - README: H1 matches dataset_description.json Name verbatim; states the 25 participants, 7 tasks, 175 BDF recordings, 4 channels, 4370 Hz sampling rate and events status; replaced the stale 2026-12-04 section headings; added a directory layout that matches the files in the repository.
+  - LICENSE: added the official NEMAR CC-BY-4.0 licence text, matching License in dataset_description.json.
+  - CHANGES: one header per version in descending date order; removed the reference to code/events_code_table.json, which is not in this repository.
+  - dataset_description.json: Version bumped to 1.0.6.
+
+1.0.5	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.4 2026-12-12
+1.0.4	2026-12-12
   - Removed unsupported equivalence wording from CHANGES.
 
-1.0.3 2026-12-12
+1.0.3	2026-12-12
   - Added .gitattributes, removed direct wording from README, bumped Version to 1.0.3.
 
-1.0.2 2026-12-12
+1.0.2	2026-12-12
   - Pinned SourceDatasets.Version in dataset_description.json and updated CHANGES date.
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper (enrich_events; applied 2026-12-06).
 
-1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 150 entries are "not documented upstream") (enrich_events).
-
-1.0.1 2026-12-04
+1.0.1	2026-12-04
   - inserted README H1 title matching dataset Name.
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -23,5 +28,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Converted zenodo:21573324 (ARSPain, Besi et al., 2026) 25-subject 4-channel shoulder surface EMG dataset (175 recordings at 4370 Hz, ~3.13 hours) into BIDS-EMG (BDF format).
