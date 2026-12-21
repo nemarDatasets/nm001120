@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)`.
+Automated signal quality and feasibility summary for `Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG

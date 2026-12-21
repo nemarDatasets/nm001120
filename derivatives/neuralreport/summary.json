@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-04T05:02:28+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
+  "dataset_title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",

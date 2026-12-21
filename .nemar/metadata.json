@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation (ARSPain sEMG Dataset)",
+  "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation",
   "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Participants performed abduction, flexion and rowing movements, as 10 repetitions or over 30 seconds, plus a rest condition. Four shoulder muscle channels were recorded with wireless sensors, and pain simulation events are annotated. This is a BIDS conversion of the original Zenodo release.",
   "methods_description": "sEMG was recorded at 4370 Hz from four channels (anterior deltoid, rear deltoid, upper trapezius, lower trapezius) using Delsys Trigno Centro (Avanti) wireless sensors. Each participant completed seven tasks (abduction, flexion and rowing, each as 10 repetitions or 30 seconds, plus rest). Pain simulation events were marked in the recordings. Data were stored as BDF and converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",

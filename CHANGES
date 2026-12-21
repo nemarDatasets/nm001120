@@ -1,3 +1,7 @@
+1.0.7	2026-12-21
+  - dataset_description.json: Name and README title now match the upstream Zenodo title verbatim, "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation" (suffix " (ARSPain sEMG Dataset)" removed); Version bumped to 1.0.7.
+  - .nemar/metadata.json and derivatives/neuralreport (summary.json, README.md): title aligned to the same upstream title.
+
 1.0.6	2026-12-20
   - participants.tsv and participants.json: removed the source_id column (the original Subject_NN folder labels); participants.tsv now lists participant_id and recordings only.
   - README: H1 matches dataset_description.json Name verbatim; states the 25 participants, 7 tasks, 175 BDF recordings, 4 channels, 4370 Hz sampling rate and events status; replaced the stale 2026-12-04 section headings; added a directory layout that matches the files in the repository.
