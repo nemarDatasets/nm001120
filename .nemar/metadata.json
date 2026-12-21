@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation",
-  "description": "Surface electromyography (sEMG) recordings from 25 participants performing simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises. Participants performed abduction, flexion and rowing movements, as 10 repetitions or over 30 seconds, plus a rest condition. Four shoulder muscle channels were recorded with wireless sensors, and pain simulation events are annotated. This is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "sEMG was recorded at 4370 Hz from four channels (anterior deltoid, rear deltoid, upper trapezius, lower trapezius) using Delsys Trigno Centro (Avanti) wireless sensors. Each participant completed seven tasks (abduction, flexion and rowing, each as 10 repetitions or 30 seconds, plus rest). Pain simulation events were marked in the recordings. Data were stored as BDF and converted to BIDS with MNE-BIDS.",
+  "description": "A surface electromyography (sEMG) dataset of simulated pain-related behaviours recorded during robotic orthopaedic shoulder rehabilitation exercises. Twenty-five participants performed abduction, flexion and rowing movements (10 repetitions or 30 seconds each) plus a resting condition, with four shoulder-muscle channels recorded at 4370 Hz. Pain-simulation events are annotated, and the data are organized in BIDS format.",
+  "methods_description": "sEMG was recorded with Delsys Trigno Centro (Avanti) wireless sensors on the anterior deltoid, rear deltoid, upper trapezius and lower trapezius at 4370 Hz. Each participant completed seven tasks (abduction, flexion and rowing, each as 10 repetitions or 30 seconds, plus rest), with pain-simulation events marked. Data were converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -121,5 +121,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2e4af381fb0a0255d85ef25e63ae220a480ad98c9d5abd5e5da5105b70b93eb9"
+  "source_hash": "c3b3c639d1e6df4970d4a8a4ae6c53273c0c6920080f02c86a90c75cd73ec938"
 }
