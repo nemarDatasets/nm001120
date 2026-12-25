@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant label; numbers 16-20 and 26 are not used"
+  },
   "recordings": {
     "Description": "Number of shoulder rehabilitation EMG recordings"
   }

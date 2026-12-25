@@ -1,5 +1,5 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Anterior_Deltoid	EMG	V	0.0	2185.0	ElectroMyoGram	4370.0	good	n/a
-Lower_Trapezius	EMG	V	0.0	2185.0	ElectroMyoGram	4370.0	good	n/a
-Rear_Deltoid	EMG	V	0.0	2185.0	ElectroMyoGram	4370.0	good	n/a
-Upper_Trapezius	EMG	V	0.0	2185.0	ElectroMyoGram	4370.0	good	n/a
+Anterior_Deltoid	EMG	V	10.0	850.0	ElectroMyoGram	4370.0	good	n/a
+Lower_Trapezius	EMG	V	10.0	850.0	ElectroMyoGram	4370.0	good	n/a
+Rear_Deltoid	EMG	V	10.0	850.0	ElectroMyoGram	4370.0	good	n/a
+Upper_Trapezius	EMG	V	10.0	850.0	ElectroMyoGram	4370.0	good	n/a

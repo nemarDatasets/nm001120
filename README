@@ -2,73 +2,64 @@
 
 ## What this dataset is
 
-BIDS (raw) surface electromyography (sEMG) dataset of simulated pain-related behaviours during robotic orthopaedic shoulder rehabilitation exercises.
+BIDS (raw) conversion of the surface EMG recordings in the Zenodo record of the same title. Healthy volunteers performed shoulder rehabilitation exercises with a robotic manipulator and, on an oral cue, acted out pain-related behaviours. No pain was induced. The EMG signals are real recordings; only the pain behaviour is acted.
 
-- 25 human participants (`sub-01` to `sub-31`, with some numbers absent; the BIDS labels are not renumbered).
-- 7 tasks: abduction10reps, abduction30secs, flexion10reps, flexion30secs, rower10reps, rower30secs, rest. The movement tasks are abduction, flexion and rowing, each performed as 10 repetitions or over 30 seconds; `rest` is a resting condition.
-- 175 BDF sEMG recordings in total (7 per participant).
-- 4 sEMG channels per recording: Anterior_Deltoid, Rear_Deltoid, Upper_Trapezius, Lower_Trapezius (Delsys Trigno Centro (Avanti) wireless sensors).
-- Sampling rate: 4370 Hz (`SamplingFrequency` in each `*_emg.json`).
-- Events and markers: 150 `*_events.tsv` files (the six non-rest tasks, 25 participants each), 1110 events in total, all with `value` 1 = `pain_simulation`. The `rest` recordings have no events file. Event onsets are in seconds and in sample numbers.
+- 25 participants. Labels run from `sub-01` to `sub-31`; 16 to 20 and 26 are not used, as in the source.
+- 7 recordings per participant, 175 BDF files, 3.13 hours in total, one session.
+- 4 EMG channels at 4370 Hz: `Anterior_Deltoid`, `Rear_Deltoid`, `Upper_Trapezius`, `Lower_Trapezius`.
 
-Source record: https://zenodo.org/records/21573324 (DOI 10.5281/zenodo.21573324).
+The data article reports 15 males and 10 females aged 21-41 years, all right-handed, with no history of musculoskeletal disorders. Sex and age are not given per participant.
 
-## Citation and contact
+## Tasks
 
-Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation". https://zenodo.org/records/21573324. This deposit is a BIDS conversion of that release.
+| Label | Condition |
+|---|---|
+| `rest` | seated upright at rest, robot not used |
+| `abduction10reps`, `abduction30secs` | shoulder abduction |
+| `flexion10reps`, `flexion30secs` | shoulder flexion |
+| `rower10reps`, `rower30secs` | scapular retraction ("rower") |
 
-Associated data article: https://doi.org/10.1016/j.dib.2026.113312
+`10reps` is 10 repetitions without a time limit; `30secs` is 30 seconds without a set number of repetitions.
 
-BIDS conversion tool: Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
+## Events
+
+The 150 movement recordings have an `*_events.tsv` file, with 1110 events in total, all `trial_type` `pain_simulation` (`value` 1). The 25 `rest` recordings have no events and no events file.
+
+Each event lasts as long as the researcher held a button while cueing the participant, so its start and end do not match the behaviour exactly. Participants chose one of three behaviours each time (raising the shoulder, sudden stiffness, or hesitation); the source does not record which one.
+
+## Recording setup
+
+Delsys Trigno Centro system with four wireless Avanti sensors, range +/-5.5 mV. The system applies a 10-850 Hz Butterworth band-pass in hardware that cannot be switched off.
 
 ## Conversion
 
-Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS 0.20.0 (`GeneratedBy` in dataset_description.json), without altering the underlying signal values.
+Source files are `Final_Dataset/Subject_NN/**/emg.csv`, which the authors describe as the raw data reorganised into one table per recording. Values were converted from millivolts to volts and written to BDF with MNE-BIDS 0.20.0; no filtering or resampling was applied. All 175 files were compared with the CSV files, and the largest difference is below 0.001 microvolt.
 
-## Licence and ethics
+- BDF stores whole one-second records, so each file is padded to the next full second. `RecordingDuration` in `*_emg.json` gives the time of the last source sample, and a `BAD_ACQ_SKIP` annotation in the BDF marks the padding.
+- The prefilter text in the BDF headers (0-2185 Hz, 50 Hz notch) was written by the export software. It is not the acquisition filter; use the values in `*_emg.json` and `*_channels.tsv`.
 
-- Licence: CC-BY-4.0, as recorded in dataset_description.json. The full licence text is in the `LICENSE` file.
-- Ethics approvals, as recorded in dataset_description.json: The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025.
+Not converted: the maximum voluntary contraction (MVC) recordings, the rectified and MVC-normalised signals, the statistics files, the PDF plots, the per-sensor files in `Raw_Data`, the sensor placement guide and the blank consent form. They are in the Zenodo record.
 
-## Directory layout
+## Source
 
-```
-.
-├── .bidsignore
-├── .gitattributes
-├── .gitignore
-├── .github/workflows/
-│   ├── bids-validation.yml
-│   ├── pr-merge.yml
-│   └── version-check.yml
-├── .nemar/
-│   └── metadata.json
-├── CHANGES
-├── LICENSE
-├── README
-├── dataset_description.json
-├── participants.json
-├── participants.tsv
-├── derivatives/
-│   └── neuralreport/
-│       ├── README.md
-│       ├── dataset_description.json
-│       ├── report.html
-│       └── summary.json
-└── sub-01/ … sub-31/ (25 participant folders: sub-01 to sub-15, sub-21 to sub-25, sub-27 to sub-31)
-    ├── sub-XX_scans.tsv
-    └── emg/
-        ├── sub-XX_task-<task>_emg.bdf         (7 per participant)
-        ├── sub-XX_task-<task>_emg.json        (7 per participant)
-        ├── sub-XX_task-<task>_channels.tsv    (7 per participant)
-        ├── sub-XX_task-<task>_events.tsv      (6 per participant; not for rest)
-        └── sub-XX_task-<task>_events.json     (6 per participant; not for rest)
-```
+- Dataset: Giulio Besi, Alessandra Fava, Haoxiang Wu, Sara Garavini, Lorenzo Sabattini, Federica Ferraguti. "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation". Zenodo, v1. URL: https://zenodo.org/records/21573324 (DOI 10.5281/zenodo.21573324).
+- Article: "sEMG dataset of simulated pain-related behaviours for robotic orthopaedic shoulder rehabilitation", Data in Brief, 2026. https://doi.org/10.1016/j.dib.2026.113312
 
-- `participants.tsv` / `participants.json`: participant_id and the number of recordings per participant.
-- `derivatives/neuralreport/`: an automated quality-control and feasibility report (derivative, not raw data). Its README gives the summary.
-- `.bidsignore`, `.gitignore`, `.gitattributes`, `.github/` and `.nemar/`: repository and platform configuration, not part of the BIDS data.
+## Ethics
 
-## At a glance
+Quoted from the article: "The study was conducted in accordance with the principles of the Declaration of Helsinki. All participants were fully informed about the experimental procedure and provided written informed consent before participation. The experimental procedure was reviewed and approved by the Research Ethics Committee of the University of Modena and Reggio Emilia (Reggio Emilia, Emilia-Romagna, Italy) under protocol number 321,787/2025."
 
-- 25 participants; 7 tasks; 175 BDF sEMG recordings; 4 channels per recording; 4370 Hz; events in 150 files for the six non-rest tasks (1110 events, marker value 1 = `pain_simulation`).
+## Licence
+
+CC-BY-4.0, matching the source record. The full text is in `LICENSE`.
+
+## Privacy
+
+The headers and every annotation of all 175 BDF files were read. Patient and recording fields hold only `X` placeholders, the start date is the placeholder 01.01.85, and the only annotation labels are `pain_simulation` and `BAD_ACQ_SKIP`. `acq_time` is `n/a` in every `*_scans.tsv`.
+
+## File layout
+
+- `sub-XX/sub-XX_scans.tsv`
+- `sub-XX/emg/`: `*_emg.bdf`, `*_emg.json` and `*_channels.tsv` for each task, plus `*_events.tsv` and `*_events.json` for the six movement tasks
+- `participants.tsv`, `participants.json`, `dataset_description.json`, `CHANGES`, `LICENSE`
+- `derivatives/neuralreport/`: automated quality-control report

@@ -1,3 +1,11 @@
+1.0.8	2026-12-25
+  - README: rewritten. States which upstream files were converted and which were not, that signals were rescaled from millivolts, how the pain labels were made, and what the privacy check covered.
+  - *_channels.tsv: low_cutoff and high_cutoff set to the 10-850 Hz hardware band-pass given in the data article (they held 0 and 2185 Hz).
+  - *_emg.json: TaskDescription rewritten; the rest recordings no longer claim that pain behaviours were simulated.
+  - participants.json: added participant_id.
+  - dataset_description.json: SourceDatasets Version set to v1, the only version of the Zenodo record; Version bumped to 1.0.8.
+  - derivatives/neuralreport: report regenerated and stored in regular Git.
+
 1.0.7	2026-12-21
   - dataset_description.json: Name and README title now match the upstream Zenodo title verbatim, "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation" (suffix " (ARSPain sEMG Dataset)" removed); Version bumped to 1.0.7.
   - .nemar/metadata.json and derivatives/neuralreport (summary.json, README.md): title aligned to the same upstream title.
