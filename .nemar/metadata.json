@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation",
-  "description": "A surface electromyography (sEMG) dataset of simulated pain-related behaviours recorded during robotic orthopaedic shoulder rehabilitation exercises. Twenty-five participants performed abduction, flexion and rowing movements (10 repetitions or 30 seconds each) plus a resting condition, with four shoulder-muscle channels recorded at 4370 Hz. Pain-simulation events are annotated, and the data are organized in BIDS format.",
-  "methods_description": "sEMG was recorded with Delsys Trigno Centro (Avanti) wireless sensors on the anterior deltoid, rear deltoid, upper trapezius and lower trapezius at 4370 Hz. Each participant completed seven tasks (abduction, flexion and rowing, each as 10 repetitions or 30 seconds, plus rest), with pain-simulation events marked. Data were converted to BIDS with MNE-BIDS.",
+  "description": "Surface EMG recordings from 25 healthy volunteers performing robotic-assisted shoulder rehabilitation exercises (abduction, flexion, scapular retraction) while acting out pain-related behaviours on an oral cue. No pain was induced. Four shoulder muscles were recorded at 4370 Hz, with annotated events marking the simulated pain episodes. The dataset is a BIDS conversion of the Zenodo record.",
+  "methods_description": "Four wireless Delsys Trigno Centro Avanti sensors recorded the anterior deltoid, rear deltoid, upper trapezius and lower trapezius at 4370 Hz (±5.5 mV, hardware 10-850 Hz band-pass). Participants performed rest, abduction, flexion and rower tasks, either as 10 repetitions or over 30 seconds, with a robotic manipulator. Researchers cued pain-simulation behaviours by holding a button, and these cues were stored as events. Source CSV files were converted from millivolts to volts and written to BDF with MNE-BIDS, with no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,15 +64,13 @@
       "term": "sEMG"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
-      "term": "shoulder rehabilitation"
+      "term": "simulated pain"
     },
     {
       "term": "robotic rehabilitation"
+    },
+    {
+      "term": "shoulder"
     },
     {
       "term": "human-robot interaction"
@@ -98,11 +96,6 @@
       "identifier": "https://nemar.org/dataset/nm001120",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -121,5 +114,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c3b3c639d1e6df4970d4a8a4ae6c53273c0c6920080f02c86a90c75cd73ec938"
+  "source_hash": "de1637398e2bd9581bfcbe46406b796f08e5cb766a690278047b78b57cc2d726"
 }
