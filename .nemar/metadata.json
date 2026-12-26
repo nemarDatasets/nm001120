@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simulated Pain in Robotic Orthopaedic Shoulder Rehabilitation",
-  "description": "Surface EMG recordings from 25 healthy volunteers performing robotic-assisted shoulder rehabilitation exercises (abduction, flexion, scapular retraction) while acting out pain-related behaviours on an oral cue. No pain was induced. Four shoulder muscles were recorded at 4370 Hz, with annotated events marking the simulated pain episodes. The dataset is a BIDS conversion of the Zenodo record.",
-  "methods_description": "Four wireless Delsys Trigno Centro Avanti sensors recorded the anterior deltoid, rear deltoid, upper trapezius and lower trapezius at 4370 Hz (±5.5 mV, hardware 10-850 Hz band-pass). Participants performed rest, abduction, flexion and rower tasks, either as 10 repetitions or over 30 seconds, with a robotic manipulator. Researchers cued pain-simulation behaviours by holding a button, and these cues were stored as events. Source CSV files were converted from millivolts to volts and written to BDF with MNE-BIDS, with no filtering or resampling.",
+  "description": "Surface EMG recordings from 25 healthy volunteers performing shoulder rehabilitation exercises (abduction, flexion, and scapular retraction) with a robotic manipulator. On an oral cue, participants acted out pain-related behaviours, and no pain was induced. Four wireless sensors recorded the anterior deltoid, rear deltoid, upper trapezius, and lower trapezius at 4370 Hz. The data are a BIDS conversion of a Zenodo release, with events marking each simulated-pain episode.",
+  "methods_description": "Four wireless Delsys Trigno Centro Avanti sensors recorded surface EMG (range +/-5.5 mV, hardware 10-850 Hz Butterworth band-pass) at 4370 Hz from the anterior deltoid, rear deltoid, upper trapezius, and lower trapezius. Participants did shoulder abduction, flexion, and rower exercises with a robotic manipulator, either 10 repetitions or 30 seconds, plus a seated rest recording. Researchers cued simulated pain behaviours verbally and held a button to mark each event. Source CSV files were converted from millivolts to volts and written to BDF with MNE-BIDS, with no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,16 +64,20 @@
       "term": "sEMG"
     },
     {
-      "term": "simulated pain"
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "Shoulder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012782"
     },
     {
       "term": "robotic rehabilitation"
     },
     {
-      "term": "shoulder"
-    },
-    {
-      "term": "human-robot interaction"
+      "term": "simulated pain behaviour"
     }
   ],
   "related_identifiers": [
@@ -104,7 +108,7 @@
     "emg"
   ],
   "sizes": [
-    "570 MB (177 files)"
+    "569 MB (176 files)"
   ],
   "formats": [
     ".bdf",
@@ -114,5 +118,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "de1637398e2bd9581bfcbe46406b796f08e5cb766a690278047b78b57cc2d726"
+  "source_hash": "d30c17d8b350f21f6e0441092e697b374330bd76807f1383b5e1b83da4fb0226"
 }
